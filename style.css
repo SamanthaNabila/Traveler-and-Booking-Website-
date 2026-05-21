@@ -27,6 +27,7 @@ a {
   width: 100%;
   margin: auto;
   background-color: bisque;
+  z-index:1000;
 }
 .navbar {
   display: flex;
@@ -73,7 +74,14 @@ a {
   border-color: var(--secondary-color);
   color: var(--secondary-color);
   font-family: var(--primary-font);
+  border:1px solid var(--secondary-color);
   border-radius: 5px;
+}
+
+#register-btn:hover{
+ color:#fff;
+  background-color: var(--secondary-color);
+  font-family: var(--primary-font);
 }
 #signIn-btn {
   font-size: 15px;
@@ -84,6 +92,13 @@ a {
   font-family: var(--primary-font);
   border-radius: 5px;
 }
+#signIn-btn:hover{
+ color:var(--secondary-color);
+  background-color: #fff;
+  font-family: var(--primary-font);
+   border:1px solid var(--secondary-color);
+}
+
 /*Mobile Menu*/
 
 .mobile-menu-items {
@@ -92,33 +107,100 @@ a {
 .mobile-menu-items.active {
   display: block;
 }
+
 #mobile-menu-toggle {
   color: #333;
   cursor: pointer;
+  font-size: 30px;
+  padding: 10px;
 }
+.logo {
+    display: flex;
+    flex-direction: row;
+  }
+  .mobile_dream_title {
+    font-size: 15px;
+    padding-left: 5px;
+  }
+  .nav_section {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  align-items: center;
+  padding: 15px 20px;
+}
+  .mobile-menu-items{
+    height: 100vh;
+   margin: 20px 30px;
+   gap:20px;
+  }
+  .mobile-menu-items ul{
+    display: flex;
+    flex-direction: column;
+   
+    margin-bottom: 30px;
+    margin-top: 20px;
+    
+  }
+  .mobile-menu-items ul li {
+    padding: 10px 0px;
+    
+
+
+
+  }
+  .mobile-menu-items ul li a {
+    display: flex;
+  align-items: center;
+  padding: 20px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #111827;
+  border-bottom: 1px solid #ead7c4;
+  transition: 0.3s;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  }
+  .mobile-menu-items ul li a i{
+    padding-right: 20px;
+    color: #2f80ed;
+  }
 @media (max-width: 768px) {
   .navbar__middle,
   .navbar-right,
   .navbar__left {
     display: none;
   }
-  .logo {
-    display: flex;
-    flex-direction: row;
-  }
-  .mobile_dream_title {
-    font-size: 11px;
-  }
+  
   .mobile-menu {
-    display: flex;
-    justify-content: space-between;
-    padding: 30px 0px;
-    max-width: 80vw;
-    margin: auto;
-    position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  
+}
+
+
+  #register-btn{
+    display: block;
+    margin-bottom: 20px;
+    text-align: center;
+    padding: 20px;
+    font-size: 22px;
   }
-  .mobile-menu-items {
-    position: absolute;
-    top: 79.2px;
+  #signIn-btn{
+    display: block;
+    margin-bottom: 20px;
+    text-align: center;
+    padding: 20px;
+    font-size: 22px;
   }
+  #register-btn i{
+    padding-right: 15px;
+    
+  }
+  #signIn-btn i{
+    padding-right: 15px;
+    
+  }
+  
 }
