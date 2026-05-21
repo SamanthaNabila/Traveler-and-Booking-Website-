@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-font: "Inter", sans-serif;
+  --primary-color: #1b1f2d;
+  --secondary-color: #2f80ed;
+}
+
+body {
+  font-family: var(--primary-font);
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #333;
+}
+.mobile-menu {
+  display: none;
+}
+.container {
+  width: 100%;
+  margin: auto;
+  background-color: bisque;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1440px;
+  margin: auto;
+}
+.navbar__left {
+  display: flex;
+}
+.navbar__left img {
+  height: 24px;
+  width: 24px;
+  font-size: 11px;
+}
+.Dream__place-title {
+  font-size: 18px;
+  line-height: 16px;
+  font-weight: 500;
+  color: var(--primary-color);
+}
+.navbar__middle ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.navbar__middle li {
+  font-size: 16px;
+  letter-spacing: 2%;
+  padding: 25px 5px;
+  color: #333;
+}
+.navbar-right {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+#register-btn {
+  font-size: 15px;
+  padding: 10px 20px;
+  background-color: #fff;
+  border-color: var(--secondary-color);
+  color: var(--secondary-color);
+  font-family: var(--primary-font);
+  border-radius: 5px;
+}
+#signIn-btn {
+  font-size: 15px;
+  padding: 10px 20px;
+  background-color: var(--secondary-color);
+  border: var(--secondary-color);
+  color: #fff;
+  font-family: var(--primary-font);
+  border-radius: 5px;
+}
+/*Mobile Menu*/
+
+.mobile-menu-items {
+  display: none;
+}
+.mobile-menu-items.active {
+  display: block;
+}
+#mobile-menu-toggle {
+  color: #333;
+  cursor: pointer;
+}
+@media (max-width: 768px) {
+  .navbar__middle,
+  .navbar-right,
+  .navbar__left {
+    display: none;
+  }
+  .logo {
+    display: flex;
+    flex-direction: row;
+  }
+  .mobile_dream_title {
+    font-size: 11px;
+  }
+  .mobile-menu {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0px;
+    max-width: 80vw;
+    margin: auto;
+    position: relative;
+  }
+  .mobile-menu-items {
+    position: absolute;
+    top: 79.2px;
+  }
+}
